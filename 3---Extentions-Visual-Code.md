@@ -4,7 +4,11 @@
 
 https://marketplace.visualstudio.com/items?itemName=AnbuselvanRocky.bootstrap5-vscode
 
-### See examples
+### short cuts
+
+bs5$
+
+**See examples**
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
 
