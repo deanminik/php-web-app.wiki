@@ -6,11 +6,11 @@ https://marketplace.visualstudio.com/items?itemName=AnbuselvanRocky.bootstrap5-v
 
 ### short cuts
 
-Basic structor -> head, title, meta, link cdn boostrap, body, scripts 
+Basic structure -> head, title, meta, link cdn boostrap, body, scripts 
 
 bs5$
 
-**See examples**
+####See examples
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
 
