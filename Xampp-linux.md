@@ -34,7 +34,7 @@ sudo kill 1078
 ```
 Then you can add port 80 correctly by running the start button
 
-##Create a project
+## Create a project
 
 Inside the /opt/lampp/name of your new project folder 
 add a php file like index.php
