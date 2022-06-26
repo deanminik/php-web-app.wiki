@@ -12,3 +12,12 @@ https://tom-select.js.org/
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1pYS49HEzvOTTQy6EmnFsAXLwDQ_s5BGr">
 
+```
+<script>
+    var settings = {};
+    // add the id of your select tag 
+    new TomSelect('#coursesList', settings);
+</script>
+
+```
+
