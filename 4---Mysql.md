@@ -24,3 +24,9 @@ Finally, add the all attributes for every column
 Insert data to a table
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1x4vAYFNGuMby5z-FHp7RQWjofSnPYL08">
+
+## Copy query
+
+After go you'll get the query, copy this into your php files 
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=155Ci57leOgRkaUm3AlfXJCCFc-xOmSM2">
