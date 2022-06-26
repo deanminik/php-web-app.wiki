@@ -18,3 +18,9 @@ Finally, add the all attributes for every column
 
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1-mkM0v_czNEaQpwIzMIPZh-2AxbWI97f">
+
+## Insert
+
+Insert data to a table
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1x4vAYFNGuMby5z-FHp7RQWjofSnPYL08">
