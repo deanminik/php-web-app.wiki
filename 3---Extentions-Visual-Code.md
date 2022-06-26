@@ -14,6 +14,8 @@ Basic structure -> head, title, meta, link cdn boostrap, body, scripts
 
 **bs5-form-input**
 
+**bs5-nav-**
+
 #### See examples
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
