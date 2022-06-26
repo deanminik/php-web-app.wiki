@@ -76,4 +76,8 @@ Cascade is used when a row is deleted in students or course, this automatically 
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1H2MKc5j696A6Qjjmn1HnLtrE7HNBIIfG">
  
+## Add a row in our table created using two ids of the tables 
 
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1Xs6W0M8s1n18gLyKtS3tRWkOFR59aOZT">
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=13fLy_IrdK26pe0zqFTzTSy-SfClXb2Eo">
