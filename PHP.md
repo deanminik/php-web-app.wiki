@@ -6,3 +6,6 @@ type="submit"
 use this php code
 
 **print_r($_POST);**
+
+## How to now which buttons the user clicked
+name="action" value="add" 
