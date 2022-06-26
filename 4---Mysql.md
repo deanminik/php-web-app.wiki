@@ -67,12 +67,12 @@ Go to the design option. So close the phpmyadmin and open it again, go to your d
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1SGCM2mQ-kN8SKC9prdqMHk_OCnjogt0z">
 
-**Cascade ? **
+### Cascade
 
 Cascade is used when a row is deleted in students or course, this automatically will be deleted it in course_student table relationship 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1cJoKQFwkGMKIIQZFKb7fOTixyHx4jaFk">
 
-**Now we have the relation**
+### NOw we have the relation 
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1H2MKc5j696A6Qjjmn1HnLtrE7HNBIIfG">
  
