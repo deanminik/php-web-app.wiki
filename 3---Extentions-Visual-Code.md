@@ -17,7 +17,12 @@ Basic structure -> head, title, meta, link cdn boostrap, body, scripts
 **bs5-nav-**
 
 Call buttons for forms submit
+
 **bs5-bgroup-default**
+
+Tables
+
+**bs5-table-default**
 
 #### See examples
 
