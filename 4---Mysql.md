@@ -30,3 +30,18 @@ Insert data to a table
 After go you'll get the query, copy this into your php files 
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=155Ci57leOgRkaUm3AlfXJCCFc-xOmSM2">
+
+## Create relationships with courses and students
+
+Create a table like course_student
+add 3 properties
+id
+id_course
+id_student
+
+like this 
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1ZQoYOAO6IEqwa2UIlmvsKPfsm0wDejE2">
+
+
+
