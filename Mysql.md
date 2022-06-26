@@ -4,3 +4,12 @@ To use the client of Database we are going to use the tool called phpmyadmin
 
 http://localhost/phpmyadmin/
 
+## Create a new database
+
+Click in new 
+
+Add a name and click in create 
+
+## Create a table
+
+Add a name to our table and the number of columns 
