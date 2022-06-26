@@ -43,5 +43,13 @@ like this
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1ZQoYOAO6IEqwa2UIlmvsKPfsm0wDejE2">
 
+### Add kies
 
+We select index add a key to every id 
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1SI9BcR0iQPXzQTGoXbY6K8x0BtbD6oIx">
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1iwyZzUCQ-aP_vmqg7OZa616dXQS-eEcN">
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1kQJd-LXaK5ILN2NvUGuYLY-61VJO2Jns">
 
