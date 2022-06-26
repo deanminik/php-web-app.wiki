@@ -8,9 +8,13 @@ https://marketplace.visualstudio.com/items?itemName=AnbuselvanRocky.bootstrap5-v
 
 Basic structure -> head, title, meta, link cdn boostrap, body, scripts 
 
-bs5$
+**bs5$**
 
-####See examples
+**bs5-card-head-foot**
+
+**bs5-form-input**
+
+#### See examples
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
 
