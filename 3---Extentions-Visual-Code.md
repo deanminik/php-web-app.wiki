@@ -16,6 +16,9 @@ Basic structure -> head, title, meta, link cdn boostrap, body, scripts
 
 **bs5-nav-**
 
+Call buttons for forms submit
+**bs5-bgroup-default**
+
 #### See examples
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
