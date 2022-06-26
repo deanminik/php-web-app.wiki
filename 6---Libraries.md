@@ -1,3 +1,10 @@
 # Tom Select
+https://tom-select.js.org/
+
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=14ocYMVVXEd9PW2EGGdg6YJlcck58stkO">
+
+## To call the CDN copy these links into your footer file.
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=10ikiXQhRSsq4lT7uu03M1QVdyTZbYDwN">
+
