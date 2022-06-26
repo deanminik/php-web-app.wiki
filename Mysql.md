@@ -13,3 +13,5 @@ Add a name and click in create
 ## Create a table
 
 Add a name to our table and the number of columns 
+
+Finally, add the all attributes for every column
