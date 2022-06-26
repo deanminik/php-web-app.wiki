@@ -8,3 +8,7 @@ https://tom-select.js.org/
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=10ikiXQhRSsq4lT7uu03M1QVdyTZbYDwN">
 
+## Usage
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1pYS49HEzvOTTQy6EmnFsAXLwDQ_s5BGr">
+
