@@ -43,9 +43,9 @@ like this
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1ZQoYOAO6IEqwa2UIlmvsKPfsm0wDejE2">
 
-### Add kies
+### Add keys
 
-We select index add a key to every id 
+We select the index and add a key to every id 
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1SI9BcR0iQPXzQTGoXbY6K8x0BtbD6oIx">
 
@@ -57,13 +57,23 @@ We select index add a key to every id
 
 Go to the design option. So close the phpmyadmin and open it again, go to your database and click on this tab 
 
+
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1Pjn8ryg-b9pezwSG-BBfHcDRMN8O07p6">
 
-<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1hndc20k8jpGD6nuMg9On-wVfYyse_klN">
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1x0j-xCUjvC_LwUcloRK0WLqVOrMTFGvK">
+
+**Then click the relation and add to the key of the table you want to refer so first the table id like student and then select the id of the course_student table in id_student property
+**
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1SGCM2mQ-kN8SKC9prdqMHk_OCnjogt0z">
 
 **Cascade ? **
 
 Cascade is used when a row is deleted in students or course, this automatically will be deleted it in course_student table relationship 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1cJoKQFwkGMKIIQZFKb7fOTixyHx4jaFk">
 
+**Now we have the relation**
+
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1H2MKc5j696A6Qjjmn1HnLtrE7HNBIIfG">
+ 
 
