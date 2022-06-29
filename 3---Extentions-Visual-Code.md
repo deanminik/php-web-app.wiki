@@ -24,6 +24,8 @@ Tables
 
 **bs5-table-default**
 
+**bs5-jump**
+
 #### See examples
 
 https://getbootstrap.com/docs/5.0/getting-started/introduction/
