@@ -27,5 +27,18 @@ http://www.fpdf.org/
 
 <img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1ZkMr4A5ySeTQrNCRCgu6La1vQ_d0H2MX">
 
+## Steps
+
+### Go to the download section
+
+Select the ZIP file, the latest
+Unzip the file 
+Drag and drop all the files into your project, in your library folder 
+
+Then call it with this:
+require('../libraries/fpdf.php');
+
+See the example in the tutorial section.
+
 
 
