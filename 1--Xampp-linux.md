@@ -16,7 +16,20 @@ Once the installation is complete, you can start XAMPP by running the following 
 ```
 sudo /opt/lampp/lampp start
 ```
-To verify that XAMPP is running correctly, open a web browser and navigate to http://localhost. You should see the XAMPP start page.
+Those details are only for terminals like this 
+
+![Screenshot_2023-02-05_15-07-17](https://user-images.githubusercontent.com/43184649/216845853-a52bb51d-c83c-4d7e-a191-384c4ef41a4f.png)
+
+To verify that XAMPP is running correctly, open a web browser and navigate to **http://localhost.** You should see the XAMPP start page.
+
+![Screenshot_2023-02-05_15-17-44](https://user-images.githubusercontent.com/43184649/216846431-680bc230-d79e-429d-8b14-21c5adb51372.png)
+
+To close you can **stop** with this command:
+
+```
+sudo /opt/lampp/lampp stop
+```
+![Screenshot_2023-02-05_15-20-15](https://user-images.githubusercontent.com/43184649/216846510-bc1f0a29-cb55-4c68-911d-721c1e11fac3.png)
 
 ______________________________________________________
 
