@@ -1,5 +1,26 @@
-## Searching xampp after installation
+Go to XAMPP and download the file xampp-linux-x64-8.2.0-0-installer.run the version obviously could be different 
 
+https://www.apachefriends.org/
+
+**Make the file executable:**
+```
+chmod +x xampp-linux-x64-8.2.0-0-installer.run
+```
+**Start installation** 
+
+```
+./xampp-linux-x64-8.2.0-0-installer.run
+```
+Follow the on-screen instructions to complete the installation process.
+Once the installation is complete, you can start XAMPP by running the following command:
+```
+sudo /opt/lampp/lampp start
+```
+To verify that XAMPP is running correctly, open a web browser and navigate to http://localhost. You should see the XAMPP start page.
+
+______________________________________________________
+
+## Searching xampp after installation
 Go to the root /opt/lampp
 
 Then
