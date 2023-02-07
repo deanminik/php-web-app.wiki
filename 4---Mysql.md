@@ -1,3 +1,7 @@
+
+[cheat_sheet_mysql.pdf](https://github.com/deanminik/php-web-app/files/10677794/cheat_sheet_mysql.pdf)
+
+
 ## Run MySQL in the browser
 
 To use the client of Database we are going to use the tool called phpmyadmin
