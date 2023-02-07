@@ -1,6 +1,6 @@
+## Cheat sheet mysql command
 
 [cheat_sheet_mysql.pdf](https://github.com/deanminik/php-web-app/files/10677794/cheat_sheet_mysql.pdf)
-
 
 ## Run MySQL in the browser
 
