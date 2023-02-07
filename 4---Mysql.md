@@ -2,6 +2,12 @@
 
 [cheat_sheet_mysql.pdf](https://github.com/deanminik/php-web-app/files/10677794/cheat_sheet_mysql.pdf)
 
+## Cheat sheet data type mysql
+
+[cheat_sheet_data_type_mysql.pdf](https://github.com/deanminik/php-web-app/files/10677847/cheat_sheet_data_type_mysql.pdf)
+
+[For more details ](https://www.databasestar.com/mysql/)
+
 ## Run MySQL in the browser
 
 To use the client of Database we are going to use the tool called phpmyadmin
