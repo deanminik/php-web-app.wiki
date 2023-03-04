@@ -13,6 +13,8 @@ chmod +x xampp-linux-x64-8.2.0-0-installer.run
 ```
 Follow the on-screen instructions to complete the installation process.
 Once the installation is complete, you can start XAMPP by running the following command:
+
+## Run or Start 
 ```
 sudo /opt/lampp/lampp start
 ```
